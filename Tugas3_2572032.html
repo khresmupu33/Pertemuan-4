@@ -1,0 +1,259 @@
+<!--2572032 - Khresna Mulia Putra-->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon – 2572032</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        /* Header Navigation */
+        .nav-table {
+            width: 100%;
+            background-color: #282b30;
+            border-collapse: collapse;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+        }
+
+        .nav-table td {
+            text-align: center;
+            padding: 10px 0;
+            width: 33.33%;
+        }
+
+        .nav-table a {
+            text-decoration: none;
+            color: white;
+            display: block;
+            width: 100%;
+            font-weight: bold;
+        }
+
+        /* Hover & Active States */
+        .nav-table td:hover {
+            background-color: #393e45;
+            cursor: pointer;
+        }
+
+        .nav-table td:active {
+            background-color: #7289da;
+        }
+
+        /* Container Settings */
+        .container {
+            width: 100%;
+            height: auto;
+            padding: 80px 50px 50px 50px; /* Padding top offset for fixed nav */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .main-table {
+            width: 90%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        .main-table img {
+            width: 500px;
+            height: 500px;
+            object-fit: contain;
+        }
+
+        /* Typography & Buttons */
+        h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+
+
+        .btn-type {
+            width: 250px;
+            height: 50px;
+            border-radius: 100px;
+            border: 1px solid black;
+            font-weight: bold;
+            background-color: #282b30;
+            color: white;
+            margin-bottom: 10px;
+        }
+
+        .btn-type:hover {
+            background-color: white !important;
+            color: black !important;
+            cursor: pointer;
+        }
+
+        /* Stats Table (Nested Table) */
+        .stats-table {
+            font-family: cursive;
+            margin-top: 15px;
+            border-collapse: collapse;
+        }
+
+        .stats-table td {
+            padding: 2px 0;
+            vertical-align: top;
+        }
+
+        .hidden-ability {
+            padding-left: 20px !important;
+        }
+
+        /* Specific Pokemon Colors */
+        .charmander-bg { background-color: #fe9441; }
+        .btn-fire { background-color: #f24405; }
+
+        .squirtle-bg { background-color: #93c8d0; }
+        .btn-water { background-color: #2389da; }
+
+        .bulbasaur-bg { background-color: #83ba36; }
+        .btn-grass { background-color: #107800; }
+        .btn-poison { background-color: #7b63ad; }
+
+        /* Alignment Utilities */
+        .text-right { text-align: right; }
+        .float-right { margin-left: auto; }
+
+        /* Footer */
+        footer p {
+            font-size: 20px;
+            text-align: center;
+            font-weight: bold;
+            padding: 20px 0;
+            background-color: white;
+        }
+    </style>
+</head>
+<body>
+    <table class="nav-table">
+        <tr>
+            <td><a href="#charmander">Charmander</a></td>
+            <td><a href="#squirtle">Squirtle</a></td>
+            <td><a href="#bulbasaur">Bulbasaur</a></td>
+        </tr>
+    </table>
+
+    <div id="charmander" class="container charmander-bg">
+        <table class="main-table">
+            <tr>
+                <td>
+                    <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/004.png" alt="Charmander">
+                </td>
+                <td>
+                    <h1 id="charmander-title">Charmander</h1>
+                    <button class="btn-type">Type</button><br>
+                    <button class="btn-type btn-fire">Fire</button>
+                    <table class="stats-table float-right">
+                        <tr>
+                            <td>Height</td>
+                            <td>: 0.6 m</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>: 8.5 kg</td>
+                        </tr>
+                        <tr>
+                            <td>Abilities</td>
+                            <td>: Blaze</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Solar Power (Hidden Ability)</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="squirtle" class="container squirtle-bg">
+        <table class="main-table">
+            <tr>
+                <td width="50%">
+                    <h1>Squirtle</h1>
+                    <button class="btn-type">Type</button><br>
+                    <button class="btn-type btn-water">Water</button>
+                    <table class="stats-table">
+                        <tr>
+                            <td>Height</td>
+                            <td>:  0.5 m</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>: 9.0 kg</td>
+                        </tr>
+                        <tr>
+                            <td>Abilities</td>
+                            <td>: Torrent</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Rain Dish (Hidden Ability)</td>
+                        </tr>
+                    </table>
+                </td>
+                <td>
+                    <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/007.png" alt="Squirtle">
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <div id="bulbasaur" class="container bulbasaur-bg">
+        <table class="main-table">
+            <tr>
+                <td>
+                    <img src="https://assets.pokemon.com/assets/cms2/img/pokedex/full/001.png" alt="Bulbasaur">
+                </td>
+                <td >
+                    <h1>Bulbasaur</h1>
+                    <button class="btn-type">Type</button><br>
+                    <button class="btn-type btn-grass">Grass</button>
+                    <button class="btn-type btn-poison">Poison</button>
+                    <table class="stats-table float-right">
+                        <tr>
+                            <td>Height</td>
+                            <td>:  0.7 m</td>
+                        </tr>
+                        <tr>
+                            <td>Weight</td>
+                            <td>: 6.9 kg</td>
+                        </tr>
+                        <tr>
+                            <td>Abilities</td>
+                            <td>: Overgrow</td>
+                        </tr>
+                        <tr>
+                            <td></td>
+                            <td>Chlorophyll (Hidden Ability)</td>
+                        </tr>
+                    </table>
+                </td>
+            </tr>
+        </table>
+    </div>
+
+    <footer>
+        <p>© 2026 2572032 Khresna Mulia Putra. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

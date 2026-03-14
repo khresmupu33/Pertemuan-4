@@ -1,0 +1,201 @@
+<!--2572032 - Khresna Mulia Putra-->
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discord – 2572032</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1e1f22;
+            display: flex;
+            justify-content: center;
+        }
+
+        .kartu {
+            width: 340px;
+            border-radius: 10px;
+            background-color: #2b2d31;
+            margin: 40px auto;
+            overflow: hidden; /* Agar border radius banner terlihat */
+            padding-bottom: 15px;
+        }
+
+        /* Banner dan Avatar */
+        .banner {
+            background-color: #4a7fa5;
+            height: 80px;
+            border-radius: 10px 10px 0 0;
+        }
+
+        .container-profil {
+            padding: 0 16px;
+        }
+
+        .avatar {
+            width: 72px;
+            height: 72px;
+            border-radius: 50%;
+            border: 4px solid #2b2d31;
+            background-color: #f7a033; /* Warna dasar avatar kucing */
+            margin-top: -36px;
+            line-height: 72px;
+            text-align: center;
+            font-size: 40px;
+            position: relative;
+        }
+
+        /* Informasi Profil */
+        .nama-profil {
+            font-size: 18px;
+            font-weight: bold;
+            color: #ffffff;
+            margin-top: 10px;
+        }
+
+        .handle {
+            font-size: 13px;
+            color: #80848e;
+            margin-bottom: 12px;
+        }
+
+        hr {
+            border: none;
+            border-top: 1px solid #3f4147;
+            margin: 12px 0;
+        }
+
+        .info-section {
+            margin-bottom: 12px;
+        }
+
+        .label-info {
+            font-size: 11px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #dbdee1;
+            margin-bottom: 4px;
+        }
+
+        .isi-info {
+            font-size: 13px;
+            color: #80848e;
+        }
+
+        /* Tab Activity */
+        .tab-pembungkus {
+            border-top: 1px solid #3f4147;
+            margin-top: 15px;
+            padding-top: 10px;
+        }
+
+        .tab-aktif {
+            font-weight: bold;
+            color: #ffffff;
+            border-bottom: 2px solid #ffffff;
+            padding-bottom: 2px;
+            font-size: 14px;
+            cursor: pointer;
+        }
+
+        .recent-text {
+            font-size: 11px;
+            font-weight: bold;
+            color: #b5bac1;
+            margin: 15px 0 10px 0;
+            text-transform: uppercase;
+        }
+
+        /* Daftar Game */
+        .game-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .game-item {
+            background-color: #1e1f22;
+            border-radius: 8px;
+            padding: 10px;
+        }
+
+        .game-ikon {
+            width: 40px;
+            height: 40px;
+            border-radius: 6px;
+            display: inline-block;
+            line-height: 40px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .game-nama {
+            font-weight: bold;
+            color: #ffffff;
+            margin-left: 50px;
+            margin-top: -40px;
+            font-size: 14px;
+        }
+
+        .game-waktu {
+            font-size: 12px;
+            color: #80848e;
+            margin-left: 50px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="kartu">
+        <div class="banner"></div>
+        <div class="container-profil">
+            <div class="avatar">&#128048;</div>
+            
+            <div class="nama-profil">ecos</div>
+            <div class="handle">ec.os • rlly</div>
+            
+            <hr>
+
+            <div class="info-section">
+                <div class="label-info">Member Since</div>
+                <div class="isi-info">Oct 19, 2016</div>
+            </div>
+
+            <div class="info-section">
+                <div class="label-info">Note (only visible to you)</div>
+                <div class="isi-info">Click to add a note</div>
+            </div>
+
+            <div class="tab-pembungkus">
+                <span class="tab-aktif">Activity</span>
+            </div>
+            
+            <div class="recent-text">Recent activity</div>
+
+            <div class="game-list">
+                <div class="game-item">
+                    <div class="game-ikon" style="background-color:#ffffff; color:#000000;">R</div>
+                    <div class="game-nama">Roblox</div>
+                    <div class="game-waktu">🎮 3w ago</div>
+                </div>
+
+                <div class="game-item">
+                    <div class="game-ikon" style="background-color:#1a1a1a; color:#ffffff;">ZZ</div>
+                    <div class="game-nama">Zenless Zone Zero</div>
+                    <div class="game-waktu">🎮 3w ago</div>
+                </div>
+
+                <div class="game-item">
+                    <div class="game-ikon" style="background-color:#2a3a4a; color:#ffffff;">W</div>
+                    <div class="game-nama">Wuthering Waves</div>
+                    <div class="game-waktu">🎮 3w ago</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
